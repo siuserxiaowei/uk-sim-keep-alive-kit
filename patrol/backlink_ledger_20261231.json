@@ -1,0 +1,280 @@
+{
+  "schema_version": "2026-12-31.v1",
+  "site": "getgiffgaff.com",
+  "dedup_primary_key": "(site, normalized_host, source_url)",
+  "generated_at": "2026-12-31T08:20:00Z",
+  "notes": "Master host-keyed backlink & target baseline ledger combining all verified live and in-flight getgiffgaff.com assets (zero duplicates).",
+  "entries": [
+    {
+      "id": "TGT-01",
+      "site": "getgiffgaff.com",
+      "category": "target_baseline",
+      "entry_type": "target_page",
+      "normalized_host": "getgiffgaff.com",
+      "source_url": "https://getgiffgaff.com/",
+      "expected_target_url": "https://getgiffgaff.com/",
+      "lifecycle_stage": "L2_LIVE"
+    },
+    {
+      "id": "TGT-02",
+      "site": "getgiffgaff.com",
+      "category": "target_baseline",
+      "entry_type": "target_page",
+      "normalized_host": "getgiffgaff.com",
+      "source_url": "https://getgiffgaff.com/tools/keep-number-reminder/",
+      "expected_target_url": "https://getgiffgaff.com/tools/keep-number-reminder/",
+      "lifecycle_stage": "L2_LIVE"
+    },
+    {
+      "id": "TGT-03",
+      "site": "getgiffgaff.com",
+      "category": "target_baseline",
+      "entry_type": "target_page",
+      "normalized_host": "getgiffgaff.com",
+      "source_url": "https://getgiffgaff.com/en/tools/keep-number-reminder/",
+      "expected_target_url": "https://getgiffgaff.com/en/tools/keep-number-reminder/",
+      "lifecycle_stage": "L2_LIVE"
+    },
+    {
+      "id": "TGT-04",
+      "site": "getgiffgaff.com",
+      "category": "target_baseline",
+      "entry_type": "target_page",
+      "normalized_host": "getgiffgaff.com",
+      "source_url": "https://getgiffgaff.com/en/tools/",
+      "expected_target_url": "https://getgiffgaff.com/en/tools/",
+      "lifecycle_stage": "L2_LIVE"
+    },
+    {
+      "id": "TGT-05",
+      "site": "getgiffgaff.com",
+      "category": "target_baseline",
+      "entry_type": "target_page",
+      "normalized_host": "getgiffgaff.com",
+      "source_url": "https://getgiffgaff.com/guides/3-usage/",
+      "expected_target_url": "https://getgiffgaff.com/guides/3-usage/",
+      "lifecycle_stage": "L2_LIVE"
+    },
+    {
+      "id": "TGT-06",
+      "site": "getgiffgaff.com",
+      "category": "target_baseline",
+      "entry_type": "target_page",
+      "normalized_host": "getgiffgaff.com",
+      "source_url": "https://getgiffgaff.com/qa/02-topup/",
+      "expected_target_url": "https://getgiffgaff.com/qa/02-topup/",
+      "lifecycle_stage": "L2_LIVE"
+    },
+    {
+      "id": "TGT-07",
+      "site": "getgiffgaff.com",
+      "category": "target_baseline",
+      "entry_type": "target_page",
+      "normalized_host": "getgiffgaff.com",
+      "source_url": "https://getgiffgaff.com/guides/codex-phone-verification/",
+      "expected_target_url": "https://getgiffgaff.com/guides/codex-phone-verification/",
+      "lifecycle_stage": "L2_LIVE"
+    },
+    {
+      "id": "TGT-08",
+      "site": "getgiffgaff.com",
+      "category": "target_baseline",
+      "entry_type": "target_page",
+      "normalized_host": "getgiffgaff.com",
+      "source_url": "https://getgiffgaff.com/guides/giffgaff-payment-3ds-failed-fix/",
+      "expected_target_url": "https://getgiffgaff.com/guides/giffgaff-payment-3ds-failed-fix/",
+      "lifecycle_stage": "L2_LIVE"
+    },
+    {
+      "id": "GH-OWN-01",
+      "site": "getgiffgaff.com",
+      "category": "own_github_asset",
+      "entry_type": "github_repo",
+      "normalized_host": "github.com",
+      "source_url": "https://github.com/siuserxiaowei/uk-sim-keep-alive-kit",
+      "expected_target_url": "https://getgiffgaff.com/en/tools/",
+      "lifecycle_stage": "L2_LIVE"
+    },
+    {
+      "id": "GH-OWN-02",
+      "site": "getgiffgaff.com",
+      "category": "own_github_asset",
+      "entry_type": "github_repo",
+      "normalized_host": "github.com",
+      "source_url": "https://github.com/siuserxiaowei/giffgaff-guide",
+      "expected_target_url": "https://getgiffgaff.com/",
+      "lifecycle_stage": "L2_LIVE"
+    },
+    {
+      "id": "GH-OWN-03",
+      "site": "getgiffgaff.com",
+      "category": "own_github_asset",
+      "entry_type": "github_repo",
+      "normalized_host": "github.com",
+      "source_url": "https://github.com/siuserxiaowei/giffgaff-china-activation-guide",
+      "expected_target_url": "https://getgiffgaff.com/en/tools/",
+      "lifecycle_stage": "L2_LIVE"
+    },
+    {
+      "id": "GH-OWN-04",
+      "site": "getgiffgaff.com",
+      "category": "own_github_asset",
+      "entry_type": "github_repo",
+      "normalized_host": "github.com",
+      "source_url": "https://github.com/siuserxiaowei/giffgaff-keep-number-guide",
+      "expected_target_url": "https://getgiffgaff.com/tools/",
+      "lifecycle_stage": "L2_LIVE"
+    },
+    {
+      "id": "GH-OWN-05",
+      "site": "getgiffgaff.com",
+      "category": "own_github_asset",
+      "entry_type": "github_repo",
+      "normalized_host": "github.com",
+      "source_url": "https://github.com/siuserxiaowei/overseas-sim-2fa-toolkit",
+      "expected_target_url": "https://getgiffgaff.com/tools/",
+      "lifecycle_stage": "L2_LIVE"
+    },
+    {
+      "id": "GH-PR-NEW-01",
+      "site": "getgiffgaff.com",
+      "category": "community_pr_20261231",
+      "entry_type": "github_pr",
+      "normalized_host": "github.com",
+      "source_url": "https://github.com/dennischancs/gg-keeper/pull/7",
+      "expected_target_url": "https://getgiffgaff.com/guides/3-usage/",
+      "lifecycle_stage": "L1_SUBMITTED"
+    },
+    {
+      "id": "GH-PR-NEW-02",
+      "site": "getgiffgaff.com",
+      "category": "community_pr_20261231",
+      "entry_type": "github_pr",
+      "normalized_host": "github.com",
+      "source_url": "https://github.com/itgoyo/awesome-crypto/pull/93",
+      "expected_target_url": "https://getgiffgaff.com/guides/3-usage/",
+      "lifecycle_stage": "L1_SUBMITTED"
+    },
+    {
+      "id": "GH-PR-NEW-03",
+      "site": "getgiffgaff.com",
+      "category": "community_pr_20261231",
+      "entry_type": "github_pr",
+      "normalized_host": "github.com",
+      "source_url": "https://github.com/ssnhd/giffgaff/pull/1",
+      "expected_target_url": "https://getgiffgaff.com/guides/3-usage/",
+      "lifecycle_stage": "L1_SUBMITTED"
+    },
+    {
+      "id": "GH-PR-NEW-04",
+      "site": "getgiffgaff.com",
+      "category": "community_pr_20261231",
+      "entry_type": "github_pr",
+      "normalized_host": "github.com",
+      "source_url": "https://github.com/gclinux/giffgaff-keeper/pull/1",
+      "expected_target_url": "https://getgiffgaff.com/guides/3-usage/",
+      "lifecycle_stage": "L1_SUBMITTED"
+    },
+    {
+      "id": "GH-PR-NEW-05",
+      "site": "getgiffgaff.com",
+      "category": "community_pr_20261231",
+      "entry_type": "github_pr",
+      "normalized_host": "github.com",
+      "source_url": "https://github.com/qianyidd/baohao/pull/1",
+      "expected_target_url": "https://getgiffgaff.com/guides/3-usage/",
+      "lifecycle_stage": "L1_SUBMITTED"
+    },
+    {
+      "id": "GH-OPEN-01",
+      "site": "getgiffgaff.com",
+      "category": "existing_open_pr_issue",
+      "entry_type": "github_pr",
+      "normalized_host": "github.com",
+      "source_url": "https://github.com/cbovis/awesome-digital-nomads/pull/136",
+      "expected_target_url": "https://getgiffgaff.com/en/tools/keep-number-reminder/",
+      "lifecycle_stage": "L1_SUBMITTED"
+    },
+    {
+      "id": "GH-OPEN-02",
+      "site": "getgiffgaff.com",
+      "category": "existing_open_pr_issue",
+      "entry_type": "github_issue",
+      "normalized_host": "github.com",
+      "source_url": "https://github.com/ruanyf/weekly/issues/13326",
+      "expected_target_url": "https://getgiffgaff.com/tools/keep-number-reminder/",
+      "lifecycle_stage": "L1_SUBMITTED"
+    },
+    {
+      "id": "GH-OPEN-03",
+      "site": "getgiffgaff.com",
+      "category": "existing_open_pr_issue",
+      "entry_type": "github_issue",
+      "normalized_host": "github.com",
+      "source_url": "https://github.com/JrSaint/finderslist/issues/307",
+      "expected_target_url": "https://getgiffgaff.com/tools/keep-number-reminder/",
+      "lifecycle_stage": "L1_SUBMITTED"
+    },
+    {
+      "id": "GH-OPEN-04",
+      "site": "getgiffgaff.com",
+      "category": "existing_open_pr_issue",
+      "entry_type": "github_issue",
+      "normalized_host": "github.com",
+      "source_url": "https://github.com/shidenggui/bloghub/issues/276",
+      "expected_target_url": "https://getgiffgaff.com/",
+      "lifecycle_stage": "L1_SUBMITTED"
+    },
+    {
+      "id": "GH-OPEN-05",
+      "site": "getgiffgaff.com",
+      "category": "existing_open_pr_issue",
+      "entry_type": "github_issue",
+      "normalized_host": "github.com",
+      "source_url": "https://github.com/EsimMoe/MiniLPA/issues/23",
+      "expected_target_url": "https://getgiffgaff.com/tools/",
+      "lifecycle_stage": "L1_SUBMITTED"
+    },
+    {
+      "id": "EXT-01",
+      "site": "getgiffgaff.com",
+      "category": "existing_external_placement",
+      "entry_type": "external_placement",
+      "normalized_host": "codexcase.org",
+      "source_url": "https://codexcase.org/articles/codex-phone-verification-giffgaff-guide-2026",
+      "expected_target_url": "https://getgiffgaff.com/guides/codex-phone-verification/",
+      "lifecycle_stage": "L2_LIVE"
+    },
+    {
+      "id": "EXT-02",
+      "site": "getgiffgaff.com",
+      "category": "existing_external_placement",
+      "entry_type": "external_placement",
+      "normalized_host": "launchfree.io",
+      "source_url": "https://launchfree.io/listings/giffgaff-keep-number-reminder.html",
+      "expected_target_url": "https://getgiffgaff.com/en/tools/keep-number-reminder/",
+      "lifecycle_stage": "L2_LIVE"
+    },
+    {
+      "id": "EXT-03",
+      "site": "getgiffgaff.com",
+      "category": "existing_external_placement",
+      "entry_type": "external_placement",
+      "normalized_host": "awesome-expat.com",
+      "source_url": "https://awesome-expat.com/roles/product-manager",
+      "expected_target_url": "https://getgiffgaff.com/en/tools/",
+      "lifecycle_stage": "L2_LIVE"
+    },
+    {
+      "id": "EXT-04",
+      "site": "getgiffgaff.com",
+      "category": "existing_external_placement",
+      "entry_type": "external_placement",
+      "normalized_host": "uneed.best",
+      "source_url": "https://www.uneed.best/tool/getgiffgaff",
+      "expected_target_url": "https://getgiffgaff.com/",
+      "lifecycle_stage": "L1_NEEDS_CLAIM_FIX",
+      "flag": "NEEDS_CLAIM_FIX"
+    }
+  ]
+}
