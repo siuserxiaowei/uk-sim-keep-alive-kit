@@ -1,0 +1,41 @@
+{
+  "name": "uk-giffgaff-sim-toolkit",
+  "title": "UK giffgaff SIM Keep-Alive, +44 Formatter & China Roaming Toolkit",
+  "version": "1.0.0",
+  "description": "Stdlib-only Python CLI and OpenClaw skill to calculate UK giffgaff SIM 6-calendar-month keep-alive deadlines (.ics), format +44 mobile numbers & APN, estimate China PAYG roaming costs, and validate SIM ICCIDs via Luhn checksum.",
+  "author": "getgiffgaff.com Open Utilities",
+  "license": "MIT",
+  "homepage": "https://getgiffgaff.com/en/tools/",
+  "documentation_url": "https://getgiffgaff.com/en/guides/giffgaff-china-roaming-rates/",
+  "keywords": [
+    "uk-sim",
+    "giffgaff",
+    "keep-alive",
+    "e164",
+    "plus44",
+    "roaming-calculator",
+    "iccid",
+    "luhn",
+    "ics-calendar"
+  ],
+  "entrypoints": {
+    "skill": "SKILL.md",
+    "cli": "scripts/uk_sim_cli.py",
+    "tests": "tests/test_uk_sim_cli.py"
+  },
+  "openclaw": {
+    "kind": "skill",
+    "requires": {
+      "bins": [
+        "python3"
+      ],
+      "pip": []
+    },
+    "os": [
+      "macos",
+      "linux",
+      "windows"
+    ]
+  },
+  "disclaimer": "Independent third-party utility — not affiliated with giffgaff Ltd. or Telefónica UK (O2)."
+}
