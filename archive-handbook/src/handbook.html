@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>2026 UK giffgaff SIM China Roaming &amp; Keep-Alive Handbook (Bilingual Reference)</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    :root {
+      --navy: #0f172a;
+      --cobalt: #1d4ed8;
+      --cobalt-soft: #eff6ff;
+      --cobalt-border: #bfdbfe;
+      --ink: #1e293b;
+      --ink-sub: #475569;
+      --ink-muted: #64748b;
+      --line: #cbd5e1;
+      --line-soft: #e2e8f0;
+      --surface: #f8fafc;
+      --emerald: #047857;
+      --emerald-bg: #ecfdf5;
+      --amber: #b45309;
+      --amber-bg: #fffbeb;
+      --amber-border: #fde68a;
+      --crimson: #b91c1c;
+      --crimson-bg: #fef2f2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: #ffffff;
+      font-size: 8.8pt;
+      line-height: 1.42;
+    }
+
+    a {
+      color: var(--cobalt);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    code, .mono {
+      font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+      font-size: 8.1pt;
+    }
+
+    .page {
+      width: 210mm;
+      height: 296mm;
+      padding: 11mm 14mm 10mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      page-break-after: always;
+      break-after: page;
+      background: #ffffff;
+      position: relative;
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    .page-body {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    /* Running Header & Footer */
+    .running-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 6px;
+      border-bottom: 1.5px solid var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .running-brand {
+      font-size: 8pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--navy);
+    }
+
+    .running-meta {
+      font-size: 7.8pt;
+      color: var(--ink-muted);
+    }
+
+    .running-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 6px;
+      border-top: 1px solid var(--line-soft);
+      font-size: 7.5pt;
+      color: var(--ink-muted);
+    }
+
+    /* Page 1 Hero Banner */
+    .cover-hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #ffffff;
+      border-radius: 10px;
+      padding: 18px 20px 16px;
+    }
+
+    .hero-badges {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 9px;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 7.5pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 2.5px 8px;
+      border-radius: 999px;
+    }
+
+    .badge-gold {
+      background: #fbbf24;
+      color: #0f172a;
+    }
+
+    .badge-glass {
+      background: rgba(255, 255, 255, 0.15);
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+    }
+
+    .cover-title-en {
+      font-size: 17.5pt;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+      margin-bottom: 5px;
+    }
+
+    .cover-title-zh {
+      font-size: 12.5pt;
+      font-weight: 600;
+      color: #cbd5e1;
+      margin-bottom: 9px;
+    }
+
+    .cover-desc {
+      font-size: 8.6pt;
+      color: #e2e8f0;
+      line-height: 1.45;
+    }
+
+    /* Headings */
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      border-left: 3.5px solid var(--cobalt);
+      padding-left: 9px;
+      margin-top: 1px;
+    }
+
+    .sec-title {
+      font-size: 10.6pt;
+      font-weight: 750;
+      color: var(--navy);
+    }
+
+    .sec-sub {
+      font-size: 7.8pt;
+      color: var(--ink-muted);
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Cards & Grids */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 7px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line-soft);
+      border-radius: 7px;
+      padding: 8px 10px;
+    }
+
+    .card-white {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      padding: 8px 10px;
+    }
+
+    .card h3, .card-white h3 {
+      font-size: 8.9pt;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 3px;
+    }
+
+    .card p, .card li, .card-white p, .card-white li {
+      font-size: 8.2pt;
+      color: var(--ink-sub);
+      line-height: 1.39;
+    }
+
+    .card ul, .card-white ul {
+      padding-left: 15px;
+    }
+
+    .stat-card {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      padding: 8px 9px;
+    }
+
+    .stat-label {
+      font-size: 7.4pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      display: block;
+    }
+
+    .stat-val {
+      font-size: 13.5pt;
+      font-weight: 800;
+      color: var(--navy);
+      display: block;
+      margin: 2px 0;
+    }
+
+    .stat-val.emerald {
+      color: var(--emerald);
+    }
+
+    .stat-val.crimson {
+      color: var(--crimson);
+    }
+
+    .stat-zh {
+      font-size: 7.8pt;
+      color: var(--ink-sub);
+    }
+
+    /* Callouts */
+    .callout {
+      border-radius: 7px;
+      padding: 7px 10px;
+      font-size: 8.1pt;
+      line-height: 1.38;
+    }
+
+    .callout-amber {
+      background: var(--amber-bg);
+      border: 1px solid var(--amber-border);
+      color: #78350f;
+    }
+
+    .callout-blue {
+      background: var(--cobalt-soft);
+      border: 1px solid var(--cobalt-border);
+      color: #1e3a8a;
+    }
+
+    .callout-red {
+      background: var(--crimson-bg);
+      border: 1px solid #fecaca;
+      color: #7f1d1d;
+    }
+
+    .callout strong {
+      font-weight: 700;
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 7.95pt;
+    }
+
+    th {
+      background: var(--navy);
+      color: #ffffff;
+      text-align: left;
+      font-weight: 650;
+      padding: 4.5px 6.5px;
+      border: 1px solid var(--navy);
+    }
+
+    td {
+      padding: 4px 6.5px;
+      border: 1px solid var(--line-soft);
+      vertical-align: top;
+      color: var(--ink);
+      line-height: 1.34;
+    }
+
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    .pill-yes {
+      display: inline-block;
+      background: var(--emerald-bg);
+      color: var(--emerald);
+      font-weight: 700;
+      font-size: 7.4pt;
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    .pill-no {
+      display: inline-block;
+      background: var(--crimson-bg);
+      color: var(--crimson);
+      font-weight: 700;
+      font-size: 7.4pt;
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    .disclaimer-box {
+      background: #f1f5f9;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 6.5px 9px;
+      font-size: 7.5pt;
+      color: var(--ink-sub);
+      line-height: 1.35;
+    }
+
+    .ref-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4.5px;
+    }
+
+    .ref-item {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 5px 8.5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .ref-title {
+      font-weight: 700;
+      font-size: 8.4pt;
+      color: var(--navy);
+      display: block;
+    }
+
+    .ref-sub {
+      font-size: 7.8pt;
+      color: var(--ink-sub);
+    }
+
+    .ref-url {
+      font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+      font-size: 7.6pt;
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== PAGE 1: COVER & EXECUTIVE SUMMARY ==================== -->
+  <section class="page">
+    <div class="page-body">
+      <div class="cover-hero">
+        <div class="hero-badges">
+          <span class="badge badge-gold">2026 Verified Edition · Verified 2026-12-28</span>
+          <span class="badge badge-glass">Bilingual Technical Reference · 中英双语保号与漫游手册</span>
+          <span class="badge badge-glass">CC BY 4.0 Open Archive</span>
+        </div>
+        <h1 class="cover-title-en">UK giffgaff SIM China Roaming &amp; 6-Month Keep-Alive Handbook</h1>
+        <p class="cover-title-zh">2026 英国 giffgaff 实体卡 / eSIM 中国大陆漫游资费、六历月保号规则与 3DS 支付排障实战手册</p>
+        <p class="cover-desc">
+          An evidence-verified operational manual for overseas UK <code>+44</code> SIM holders: exact 6-calendar-month inactivity mathematics (vs. the 180-day myth), China Mainland Pay As You Go (PAYG) roaming tariff controls, and 3D Secure (3DS) cross-border payment troubleshooting states.
+        </p>
+      </div>
+
+      <div class="sec-head">
+        <h2 class="sec-title">Executive Quick-Reference Card · 核心数据速查卡</h2>
+        <span class="sec-sub">Tariff &amp; Policy Baseline: 2026-12-28</span>
+      </div>
+
+      <div class="grid-4">
+        <div class="stat-card">
+          <span class="stat-label">Incoming SMS · 收短信</span>
+          <span class="stat-val emerald">£0.00</span>
+          <span class="stat-zh">中国大陆接收验证码免费<br/>Free in China Mainland</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Outgoing SMS · 发短信</span>
+          <span class="stat-val">£0.30 / txt</span>
+          <span class="stat-zh">保号核心动作 (每5个月1条)<br/>Resets 6-month timer</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Voice Calls · 语音通话</span>
+          <span class="stat-val">£1.00 / min</span>
+          <span class="stat-zh">拨打与接听双向同价<br/>Make or receive in China</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Roaming Data · 漫游流量</span>
+          <span class="stat-val crimson">£0.20 / MB</span>
+          <span class="stat-zh">折合 £204.80/GB · 务必关闭<br/>Keep Data Roaming OFF</span>
+        </div>
+      </div>
+
+      <div class="callout callout-amber">
+        <strong>Critical Distinction · 核心避坑提示 (Goodybag vs. PAYG Credit):</strong><br/>
+        UK monthly plans (<em>goodybags</em>) cover domestic UK usage and eligible EU roaming only — they <strong>NEVER</strong> cover China Mainland. All China roaming actions bill strictly from <strong>Pay As You Go (PAYG) Credit</strong>. Receiving free OTP texts does <strong>NOT</strong> reset the 6-calendar-month inactivity clock.<br/>
+        英国月租套餐（Goodybag/Plan）仅适用于英国本土及符合条件的欧盟漫游，<strong>不包含中国大陆</strong>。在中国大陆漫游必须使用 <strong>PAYG 话费余额（Credit）</strong>；仅免费接收验证码短信<strong>不会</strong>重置 6 个日历月的停机保号倒计时。
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Scope of This Handbook · 手册涵盖范围</h3>
+          <ul>
+            <li><strong>Section 01 (Page 2):</strong> Official 6-Calendar-Month Inactivity Rule vs. the "180-Day Myth" &amp; Month-End Clamping Matrix（官方 6 个日历月规则与“180天误区”对照表）.</li>
+            <li><strong>Section 02 (Page 3):</strong> Verified China Mainland PAYG Roaming Tariffs, SMS Character Encoding &amp; Zero-Drain Phone Settings（中国大陆漫游资费明细、短信编码折算与防偷跑设置）.</li>
+            <li><strong>Section 03 (Page 4):</strong> 3D Secure (3DS) Payment Failure Troubleshooting State Machine（激活与充值 3DS 跨境支付失败五态排障矩阵）.</li>
+            <li><strong>Section 04 (Page 5):</strong> Keep-Alive SOP, USSD/APN Reference &amp; Official Citations（年度 £0.60 保号标准作业程序、APN/USSD 指令与在线工具索引）.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Primary Online Tools &amp; Guides · 配套在线工具</h3>
+          <ul>
+            <li><strong>Keep-Alive <code>.ics</code> Reminder Tool (在线保号日历生成器):</strong><br/><a href="https://getgiffgaff.com/en/tools/keep-number-reminder/">https://getgiffgaff.com/en/tools/keep-number-reminder/</a></li>
+            <li><strong>China Roaming Rates Guide (中国漫游资费英文详单):</strong><br/><a href="https://getgiffgaff.com/en/guides/giffgaff-china-roaming-rates/">https://getgiffgaff.com/en/guides/giffgaff-china-roaming-rates/</a></li>
+            <li><strong>SIM Usage &amp; Keep-Alive SOP (日常使用与保号中文指南):</strong><br/><a href="https://getgiffgaff.com/guides/3-usage/">https://getgiffgaff.com/guides/3-usage/</a></li>
+            <li><strong>3DS Payment Fix Guide (3DS 支付失败排障指南):</strong><br/><a href="https://getgiffgaff.com/guides/giffgaff-payment-3ds-failed-fix/">https://getgiffgaff.com/guides/giffgaff-payment-3ds-failed-fix/</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="disclaimer-box">
+        <strong>Independent Third-Party Disclaimer · 独立第三方声明：</strong>
+        This publication is an independent third-party technical reference compiled for cross-border telecom users and is <strong>not affiliated with, endorsed by, or sponsored by giffgaff Ltd. or Telefónica UK (O2)</strong>. All roaming rates and inactivity rules were verified against operator terms as of <strong>2026-12-28</strong>. Always confirm live terms before travelling.<br/>
+        本手册为独立第三方技术参考资料，<strong>与 giffgaff Ltd. 及英国 O2（Telefónica UK）无任何隶属、官方授权或背书关系</strong>。所有资费与保号规则均按 2026-12-28 核验，实际计费请以运营商最新官方条款为准。
+      </div>
+    </div>
+
+    <footer class="running-footer">
+      <span>2026 UK giffgaff SIM China Roaming &amp; Keep-Alive Handbook (CC BY 4.0)</span>
+      <span><a href="https://getgiffgaff.com/en/guides/giffgaff-china-roaming-rates/">getgiffgaff.com</a> · Page 1 of 5</span>
+    </footer>
+  </section>
+
+  <!-- ==================== PAGE 2: 6-CALENDAR-MONTH RULE VS 180-DAY MYTH ==================== -->
+  <section class="page">
+    <div class="page-body">
+      <header class="running-header">
+        <span class="running-brand">Section 01 · Inactivity Policy &amp; Calendar Mathematics</span>
+        <span class="running-meta">6 Calendar Months vs. 180-Day Myth · 六历月保号规则详解</span>
+      </header>
+
+      <div class="sec-head">
+        <h2 class="sec-title">1. Official 6-Calendar-Month Rule vs. "180-Day Myth" · 六历月与180天误区</h2>
+        <span class="sec-sub">giffgaff Terms &amp; Conditions Clause</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="card-white">
+          <h3>English Rule Summary</h3>
+          <p>
+            Under giffgaff's Terms &amp; Conditions, a SIM card is deemed inactive and scheduled for disconnection if none of the qualifying chargeable or top-up actions occur within any continuous <strong>6-calendar-month</strong> period. Because calendar months vary between 28, 29, 30, and 31 days, 6 calendar months spans <strong>181 to 184 days</strong> — never a fixed "180 days." Relying on rough day counts or forgetting end-of-month clamping causes avoidable number loss.
+          </p>
+        </div>
+        <div class="card-white">
+          <h3>中文规则解析</h3>
+          <p>
+            根据 giffgaff 官方服务条款，若连续 <strong>6 个日历月（6 Calendar Months）</strong> 内未产生任何合规计费或充值行为，号码将被判定休眠并回收。由于大小月与闰年二月天数不同，6 个日历月实际跨度为 <strong>181 至 184 天</strong>，并非网传固定的“180天”。月末日期需遵循<strong>日历月末截断（Clamping）</strong>原则，强烈建议在第 <strong>5 个日历月</strong>节点提前执行保号动作。
+          </p>
+        </div>
+      </div>
+
+      <div class="sec-head">
+        <h2 class="sec-title">1.1 Qualifying vs. Non-Qualifying Actions · 合规保号动作与无效误区对照</h2>
+        <span class="sec-sub">What Resets the 6-Month Clock?</span>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 30%;">SIM Activity / 操作行为</th>
+            <th style="width: 14%;">Resets Clock?</th>
+            <th style="width: 28%;">China PAYG Cost / 中国成本</th>
+            <th style="width: 28%;">Operational Note / 实操说明</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Send 1 Outgoing SMS</strong><br/>主动发送 1 条普通短信</td>
+            <td><span class="pill-yes">YES · 有效</span></td>
+            <td><strong>£0.30</strong> per standard SMS</td>
+            <td>Lowest-cost overseas keep-alive method (~£0.60/year). 最低成本海外保号方式。</td>
+          </tr>
+          <tr>
+            <td><strong>Make a Chargeable Call</strong><br/>拨打或接听计费语音电话</td>
+            <td><span class="pill-yes">YES · 有效</span></td>
+            <td><strong>£1.00 / min</strong> (billed per min)</td>
+            <td>Must connect and incur a PAYG charge; unanswered rings do not count. 需接通产生扣费。</td>
+          </tr>
+          <tr>
+            <td><strong>Chargeable Mobile Data</strong><br/>产生计费蜂窝移动数据连接</td>
+            <td><span class="pill-yes">YES · 有效</span></td>
+            <td><strong>£0.20 / MB</strong> (High drain risk)</td>
+            <td>Valid in T&amp;Cs, but background sync can burn £5+ in seconds. 极易后台跑光余额，不推荐。</td>
+          </tr>
+          <tr>
+            <td><strong>Top-Up Credit or Buy Plan</strong><br/>充值 PAYG 余额或购买套餐</td>
+            <td><span class="pill-yes">YES · 有效</span></td>
+            <td><strong>£10.00 min</strong> card/voucher top-up</td>
+            <td>Resets timer immediately even without SIM radio signal. 无信号状态下网页充值亦有效。</td>
+          </tr>
+          <tr>
+            <td><strong>Receive Free Incoming SMS / OTP</strong><br/>仅免费接收短信或银行验证码</td>
+            <td><span class="pill-no">NO · 无效</span></td>
+            <td>£0.00 (Free)</td>
+            <td><strong>#1 cause of lost SIMs!</strong> Passive free SMS never resets timer. 头号丢号原因，收短信不保号！</td>
+          </tr>
+          <tr>
+            <td><strong>App/Web Login or Wi-Fi Calling Check</strong><br/>仅连 Wi-Fi 登录 App 或开机驻网</td>
+            <td><span class="pill-no">NO · 无效</span></td>
+            <td>£0.00</td>
+            <td>Account login or idle tower registration without billing does not count. 仅开机或登录账号无效。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="sec-head">
+        <h2 class="sec-title">1.2 Calendar-Month Clamping &amp; Leap-Year Matrix · 月末截断与闰年跨度表</h2>
+        <span class="sec-sub">Exact Date Arithmetic Examples</span>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Last Qualifying Date<br/>上次合规扣费/充值日</th>
+            <th>5-Month Checkpoint (Recommended)<br/>5历月安全提醒日（建议执行）</th>
+            <th>6-Calendar-Month Hard Cutoff<br/>6历月官方停机红线</th>
+            <th>180-Day Approximation<br/>180天错误估算日</th>
+            <th>Actual Days<br/>真实天数</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="mono">2026-01-31</td>
+            <td class="mono"><strong>2026-06-30</strong> (Clamped 31→30)</td>
+            <td class="mono"><strong>2026-07-31</strong></td>
+            <td class="mono">2026-07-30 (-1d)</td>
+            <td>181 days</td>
+          </tr>
+          <tr>
+            <td class="mono">2026-03-31</td>
+            <td class="mono"><strong>2026-08-31</strong></td>
+            <td class="mono"><strong>2026-09-30</strong> (Clamped 31→30)</td>
+            <td class="mono">2026-09-27 (-3d)</td>
+            <td>183 days</td>
+          </tr>
+          <tr>
+            <td class="mono">2025-08-31 (Non-Leap)</td>
+            <td class="mono"><strong>2026-01-31</strong></td>
+            <td class="mono"><strong>2026-02-28</strong> (Clamped 31→28)</td>
+            <td class="mono">2026-02-27 (-1d)</td>
+            <td>181 days</td>
+          </tr>
+          <tr>
+            <td class="mono">2023-08-31 (into Leap 2024)</td>
+            <td class="mono"><strong>2024-01-31</strong></td>
+            <td class="mono"><strong>2024-02-29</strong> (Leap Feb 29)</td>
+            <td class="mono">2024-02-27 (-2d)</td>
+            <td>182 days</td>
+          </tr>
+          <tr>
+            <td class="mono">2026-05-15</td>
+            <td class="mono"><strong>2026-10-15</strong></td>
+            <td class="mono"><strong>2026-11-15</strong></td>
+            <td class="mono">2026-11-11 (-4d)</td>
+            <td>184 days</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout callout-blue">
+        <strong>Generate Your Personal RFC 5545 <code>.ics</code> Schedule · 一键生成保号日历提醒：</strong>
+        Avoid manual date math. Export an Apple/Google/Outlook <code>.ics</code> reminder with automatic month-end clamping at:
+        <a href="https://getgiffgaff.com/en/tools/keep-number-reminder/">https://getgiffgaff.com/en/tools/keep-number-reminder/</a>
+      </div>
+    </div>
+
+    <footer class="running-footer">
+      <span>Section 01 · Official 6-Calendar-Month Inactivity Policy</span>
+      <span><a href="https://getgiffgaff.com/en/tools/keep-number-reminder/">getgiffgaff.com/en/tools/keep-number-reminder/</a> · Page 2 of 5</span>
+    </footer>
+  </section>
+
+  <!-- ==================== PAGE 3: VERIFIED CHINA PAYG ROAMING RATES & PHONE SETUP ==================== -->
+  <section class="page">
+    <div class="page-body">
+      <header class="running-header">
+        <span class="running-brand">Section 02 · China Mainland PAYG Roaming Tariffs</span>
+        <span class="running-meta">Verified Tariff Baseline: 2026-12-28 · 中国大陆漫游资费与手机设置</span>
+      </header>
+
+      <div class="sec-head">
+        <h2 class="sec-title">2. Verified China Mainland PAYG Roaming Rates · 中国大陆漫游官方资费表</h2>
+        <span class="sec-sub">Verified as of 2026-12-28</span>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 24%;">Service Type / 业务类型</th>
+            <th style="width: 18%;">PAYG Rate / 资费标准</th>
+            <th style="width: 18%;">Covered by Plan?</th>
+            <th style="width: 40%;">Billing Rules &amp; Edge Cases / 计费细则与注意事项</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Incoming SMS</strong><br/>接收短信（含验证码）</td>
+            <td><strong style="color: #047857;">Free (£0.00)</strong></td>
+            <td>N/A (Always Free)</td>
+            <td>Free worldwide on local partner networks (China Mobile / China Unicom). 全球免费接收短信。</td>
+          </tr>
+          <tr>
+            <td><strong>Outgoing SMS</strong><br/>发送短信（至英国/全球）</td>
+            <td><strong>£0.30 / message</strong></td>
+            <td><span class="pill-no">NO · 仅扣余额</span></td>
+            <td>160 chars in standard ASCII (GSM-7), or <strong>70 chars</strong> if containing Chinese/emoji (UCS-2). 含中文或表情按70字/条拆分计费！</td>
+          </tr>
+          <tr>
+            <td><strong>Making Voice Calls</strong><br/>在中国拨打电话</td>
+            <td><strong>£1.00 / minute</strong></td>
+            <td><span class="pill-no">NO · 仅扣余额</span></td>
+            <td>Billed per minute. Dial in strict E.164 format (e.g. <code>+44 7xxx xxxxxx</code> or <code>+86 ...</code>). 按分钟计费，建议使用 +国家代码。</td>
+          </tr>
+          <tr>
+            <td><strong>Receiving Voice Calls</strong><br/>在中国接听来电</td>
+            <td><strong>£1.00 / minute</strong></td>
+            <td><span class="pill-no">NO · 仅扣余额</span></td>
+            <td>Rejecting/ignoring calls can divert to Voicemail and trigger charges if voicemail is active. 拒接转语音信箱可能产生扣费，建议关闭语音信箱。</td>
+          </tr>
+          <tr>
+            <td><strong>Mobile Data Roaming</strong><br/>中国大陆漫游流量</td>
+            <td><strong style="color: #b91c1c;">£0.20 / MB</strong><br/>(£204.80 / GB)</td>
+            <td><span class="pill-no">NO · 仅扣余额</span></td>
+            <td>50 MB of background OS photo/app sync costs <strong>£10.00</strong>! Always keep Data Roaming OFF. 后台同步50MB即耗尽10英镑！</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="grid-2">
+        <div class="card-white">
+          <h3>SMS Encoding Trap · 短信字符编码折算陷阱</h3>
+          <p>
+            When sending your 5-month keep-alive SMS from China, send pure English ASCII text under 160 characters (e.g., <code>Keep alive check</code>) so it bills as exactly <strong>1 segment (£0.30)</strong>. Including even a single Chinese character, smart quote, or emoji switches encoding from GSM-7 to UCS-2 (70 chars/segment), which can split long messages into 2–3 segments (£0.60–£0.90).<br/>
+            发送保号短信时请使用<strong>纯英文字符且不超过 160 字符</strong>（仅扣 £0.30）。只要包含任意一个汉字、中文标点或 Emoji，短信编码即切换为 UCS-2（70 字符/条），超长将按多条叠加扣费。
+          </p>
+        </div>
+        <div class="card-white">
+          <h3>Annual Keep-Alive Budget · 年度保号真实成本核算</h3>
+          <p>
+            • Initial minimum PAYG credit top-up: <strong>£10.00</strong><br/>
+            • Keep-alive action every 5 calendar months: <strong>1 SMS = £0.30</strong><br/>
+            • Annual expenditure (2–3 SMS/year): <strong>£0.60 – £0.90 / year</strong><br/>
+            • Coverage of £10.00 PAYG balance: <strong>33 cycles (~13+ years)</strong> assuming Data Roaming is OFF and Voicemail is disabled.<br/>
+            关闭数据漫游与语音信箱后，£10 初始话费余额可发送 33 次保号短信（每年仅需 £0.60–£0.90），理论可支撑十余年低成本保号。
+          </p>
+        </div>
+      </div>
+
+      <div class="sec-head">
+        <h2 class="sec-title">2.1 Zero-Drain Device Protection Checklist · 手机零偷跑防护设置清单</h2>
+        <span class="sec-sub">iOS &amp; Android Dual-SIM Setup</span>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 26%;">Setting Item / 设置项</th>
+            <th style="width: 37%;">iOS (iPhone) Path / 苹果设置路径</th>
+            <th style="width: 37%;">Android Path / 安卓设置路径</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1. Disable Data Roaming</strong><br/>关闭数据漫游（最关键）</td>
+            <td><code>Settings → Cellular → [giffgaff SIM] → Data Roaming: OFF</code><br/>设置 → 蜂窝网络 → 选择 giffgaff 号码 → 数据漫游：<strong>关闭</strong></td>
+            <td><code>Settings → Mobile Network → [giffgaff SIM] → Data Roaming: OFF</code><br/>设置 → 移动网络 → giffgaff 卡 → 数据漫游：<strong>关闭</strong></td>
+          </tr>
+          <tr>
+            <td><strong>2. Disable Auto Data Switching</strong><br/>关闭蜂窝数据自动切换</td>
+            <td><code>Settings → Cellular → Cellular Data → Allow Cellular Data Switching: OFF</code><br/>关闭“允许切换蜂窝数据”，防止副卡临时走流量。</td>
+            <td><code>Settings → SIM Manager → Default Mobile Data: [Local CN SIM]</code><br/>默认移动数据锁定国内主卡，关闭“智能切换副卡上网”。</td>
+          </tr>
+          <tr>
+            <td><strong>3. Disable Voicemail Divert</strong><br/>关闭语音信箱防骚扰来电扣费</td>
+            <td colspan="2">Dial <code>1626</code> (when in UK) or manage Voicemail settings via giffgaff dashboard / agent if roaming; avoid pressing "Decline" on unknown calls in China (let them ring out silently so no call connection occurs). 在漫游状态下遇到陌生推销来电请静音等待自然挂断，切勿接听。</td>
+          </tr>
+          <tr>
+            <td><strong>4. Verify Official APN</strong><br/>核对官方 APN 参数</td>
+            <td colspan="2">APN: <code>giffgaff.com</code> &nbsp;|&nbsp; Username: <code>gg</code> &nbsp;|&nbsp; Password: <code>p</code> (or blank) &nbsp;|&nbsp; Check PAYG balance free via USSD: <code>*100#</code></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout callout-blue">
+        <strong>Full China Roaming Tariff &amp; Signal Troubleshooting Guide · 完整漫游资费与无信号排查指南：</strong><br/>
+        EN: <a href="https://getgiffgaff.com/en/guides/giffgaff-china-roaming-rates/">https://getgiffgaff.com/en/guides/giffgaff-china-roaming-rates/</a> &nbsp;|&nbsp;
+        中文: <a href="https://getgiffgaff.com/guides/3-usage/">https://getgiffgaff.com/guides/3-usage/</a>
+      </div>
+    </div>
+
+    <footer class="running-footer">
+      <span>Section 02 · China Mainland PAYG Roaming Tariffs (Verified 2026-12-28)</span>
+      <span><a href="https://getgiffgaff.com/en/guides/giffgaff-china-roaming-rates/">getgiffgaff.com/en/guides/giffgaff-china-roaming-rates/</a> · Page 3 of 5</span>
+    </footer>
+  </section>
+
+  <!-- ==================== PAGE 4: 3DS PAYMENT FAILURE TROUBLESHOOTING STATES ==================== -->
+  <section class="page">
+    <div class="page-body">
+      <header class="running-header">
+        <span class="running-brand">Section 03 · Cross-Border Payment &amp; 3D Secure Diagnostics</span>
+        <span class="running-meta">3DS Failure Troubleshooting States · 激活与充值 3DS 支付失败排障</span>
+      </header>
+
+      <div class="sec-head">
+        <h2 class="sec-title">3. 3DS Payment Failure Troubleshooting States · 3DS 支付失败五态排障矩阵</h2>
+        <span class="sec-sub">EMV 3-D Secure 2.x Diagnostics</span>
+      </div>
+
+      <p style="font-size: 8.5pt; color: var(--ink-sub);">
+        Activating a new giffgaff SIM or topping up PAYG credit from outside the UK requires passing <strong>EMV 3-D Secure (3DS2)</strong> authentication in GBP (£). Most checkout failures fall into five deterministic technical states. Identify your exact symptom below before retrying — repeated blind retries trigger automated fraud lockouts.<br/>
+        在英国境外激活 SIM 卡或充值英镑余额时，支付网关强制校验 <strong>EMV 3DS 2.x</strong> 安全验证。切勿盲目连续点重试（连续失败 3 次极易触发 24 小时风控锁单），请先按下列五种状态精准定位根因：
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 19%;">Failure State<br/>故障状态</th>
+            <th style="width: 25%;">Observed Symptom<br/>页面报错 / 现象</th>
+            <th style="width: 25%;">Root Cause<br/>底层技术原因</th>
+            <th style="width: 31%;">Verified Resolution<br/>标准排障操作步骤</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>State 01</strong><br/>3DS Challenge Blank / Blocked<br/>验证弹窗白屏卡死</td>
+            <td>Spinner freezes after clicking Pay, or blank white modal appears where bank SMS/App challenge should load.</td>
+            <td>In-app WebView (WeChat/小红书内置浏览器), ad-blocker, or split-tunnel proxy drops the bank's ACS challenge iframe.</td>
+            <td>Use desktop <strong>Chrome Incognito / clean profile</strong>; disable ad/script blockers on <code>giffgaff.com</code> and your bank domain; never pay inside mobile social app WebViews.</td>
+          </tr>
+          <tr>
+            <td><strong>State 02</strong><br/>Declined After 3DS OTP<br/>输完验证码仍拒付</td>
+            <td>Bank 3DS SMS/App prompt succeeds, but giffgaff returns <em>"Oops, payment declined / check card details."</em></td>
+            <td>Dual-badge UnionPay+Visa/MC card incompatible with UK 3DS2 routing, overseas GBP e-commerce lock, or 0-balance debit hold failure.</td>
+            <td>Switch to a <strong>single-network Visa or Mastercard</strong> credit/debit card; enable "Overseas Online / Card-Not-Present" &amp; sufficient GBP limit in your banking app first.</td>
+          </tr>
+          <tr>
+            <td><strong>State 03</strong><br/>Geo-Velocity / IP Hop Reject<br/>节点跳变风控拦截</td>
+            <td>Checkout immediately rejects card before 3DS loads, despite card working on other international sites.</td>
+            <td>Proxy load-balancer switches exit IPs/countries mid-session between login, cart, and payment gateway handshake.</td>
+            <td>Lock a <strong>single stable connection</strong> (or direct network if reachable) from login through payment completion; clear cookies before starting a fresh session.</td>
+          </tr>
+          <tr>
+            <td><strong>State 04</strong><br/>Gateway Rate-Limit Lockout<br/>高频重试冷却锁单</td>
+            <td>Every card (even valid UK cards) instantly fails within 1 second after 3+ rapid failed attempts.</td>
+            <td>Payment processor velocity rule places a temporary 24-hour anti-fraud hold on the account/browser fingerprint.</td>
+            <td><strong>Stop retrying immediately!</strong> Wait a full <strong>24 hours</strong> without submitting any card, then retry once using a clean desktop browser + verified single-badge card.</td>
+          </tr>
+          <tr>
+            <td><strong>State 05</strong><br/>Emergency Keep-Alive Deadline<br/>保号临期兜底充值</td>
+            <td>6-month cutoff is days away, and no Visa/Mastercard passes 3DS online checkout.</td>
+            <td>Card payment rail blocked while inactivity timer requires urgent account top-up or chargeable usage.</td>
+            <td>Redeem an official <strong>16-digit giffgaff / O2 GBP Top-Up Voucher</strong> via dashboard or dial <code>43430</code> (bypasses card 3DS entirely and resets the 6-month timer).</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Pre-Payment Clean Environment Checklist · 支付前环境自检</h3>
+          <ul>
+            <li><strong>Browser:</strong> Desktop Chrome / Safari clean window (zero privacy/adblock extensions active).</li>
+            <li><strong>Card Type:</strong> Pure single-logo Visa or Mastercard (avoid legacy magnetic/dual-logo cards).</li>
+            <li><strong>Billing Address:</strong> Keep postcode consistent and clean Alphanumeric ASCII characters only (no Chinese characters in address lines).</li>
+            <li><strong>Auto-Renew Toggle:</strong> If topping up PAYG credit only, ensure you select <strong>"Pay As You Go credit"</strong> rather than an unwanted recurring monthly UK plan.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>支付避坑与账单地址填写规范（中文要点）</h3>
+          <ul>
+            <li><strong>拒绝内置浏览器：</strong>切勿在微信、微博等 App 内点击链接直接付款，务必复制到桌面端 Chrome 无痕窗口操作。</li>
+            <li><strong>纯单标外币卡：</strong>优先使用纯 Visa 或纯 Mastercard 单标全币种信用卡/借记卡，并在银行 App 内打开“境外线上无卡支付”开关。</li>
+            <li><strong>地址全英文字符：</strong>账单姓名与地址栏仅填写英文/拼音与数字，切勿混入中文字符或全角标点符号。</li>
+            <li><strong>认准充余额入口：</strong>中国漫游保号请认准 <strong>Add Credit（充值话费余额）</strong>，切勿误买仅限英国/欧盟使用的月租套餐。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout callout-red">
+        <strong>Step-by-Step 3DS Payment Fix Walkthrough · 完整 3DS 支付排障图文手册：</strong><br/>
+        Detailed error screenshots, bank card compatibility notes, and recovery steps:
+        <a href="https://getgiffgaff.com/guides/giffgaff-payment-3ds-failed-fix/">https://getgiffgaff.com/guides/giffgaff-payment-3ds-failed-fix/</a>
+      </div>
+    </div>
+
+    <footer class="running-footer">
+      <span>Section 03 · 3D Secure (3DS) Payment Troubleshooting Matrix</span>
+      <span><a href="https://getgiffgaff.com/guides/giffgaff-payment-3ds-failed-fix/">getgiffgaff.com/guides/giffgaff-payment-3ds-failed-fix/</a> · Page 4 of 5</span>
+    </footer>
+  </section>
+
+  <!-- ==================== PAGE 5: KEEP-ALIVE SOP, SHORTCODES & OFFICIAL CITATIONS ==================== -->
+  <section class="page">
+    <div class="page-body">
+      <header class="running-header">
+        <span class="running-brand">Section 04 · Standard Operating Procedure &amp; Reference Index</span>
+        <span class="running-meta">5-Step Keep-Alive SOP &amp; Citations · 保号标准流程与参考索引</span>
+      </header>
+
+      <div class="sec-head">
+        <h2 class="sec-title">4. Five-Step Overseas Keep-Alive SOP · 海外低成本保号五步标准作业流程</h2>
+        <span class="sec-sub">Repeatable Every 5 Calendar Months</span>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 10%;">Step</th>
+            <th style="width: 45%;">English Action Protocol</th>
+            <th style="width: 45%;">中文标准执行动作</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>01</strong></td>
+            <td><strong>Check Baseline Balance:</strong> Dial <code>*100#</code> (free USSD) or check the giffgaff dashboard over Wi-Fi and record your exact PAYG credit (e.g. <code>£10.00</code>).</td>
+            <td><strong>记录行动前余额：</strong>拨打免费指令 <code>*100#</code> 或在 Wi-Fi 下查看面板，确认当前 PAYG 话费余额（例如 <code>£10.00</code>）。</td>
+          </tr>
+          <tr>
+            <td><strong>02</strong></td>
+            <td><strong>Confirm Data Roaming is OFF:</strong> Verify cellular Data Roaming is disabled on the giffgaff line before enabling the SIM radio in China.</td>
+            <td><strong>确认关闭数据漫游：</strong>打开 SIM 卡信号前，再次核实该卡的“数据漫游”与“自动切换蜂窝数据”处于关闭状态。</td>
+          </tr>
+          <tr>
+            <td><strong>03</strong></td>
+            <td><strong>Send 1 Pure-ASCII SMS (£0.30):</strong> Send a short English text (&lt;160 ASCII chars, e.g. <code>Keep alive ping</code>) to a valid UK <code>+44</code> or international E.164 number.</td>
+            <td><strong>发送 1 条纯英文短信（£0.30）：</strong>向有效号码（带 <code>+44</code> 或 <code>+86</code> 国际区号）发送一条纯英文短句（不含汉字与表情）。</td>
+          </tr>
+          <tr>
+            <td><strong>04</strong></td>
+            <td><strong>Verify £0.30 Deduction:</strong> Re-dial <code>*100#</code> after 2–5 minutes and confirm PAYG balance decreased by <code>£0.30</code> (e.g. <code>£10.00 → £9.70</code>). Deduction proves a qualifying billing event!</td>
+            <td><strong>核验 £0.30 真实扣费：</strong>等待 2–5 分钟后再次拨打 <code>*100#</code>，确认余额精确减少 <code>£0.30</code>。<strong>余额发生扣减即代表保号计时器已成功重置！</strong></td>
+          </tr>
+          <tr>
+            <td><strong>05</strong></td>
+            <td><strong>Export Next 5-Month <code>.ics</code> Reminder:</strong> Input today's date into the Keep-Alive Reminder tool to schedule your next 5-calendar-month alarm.</td>
+            <td><strong>导出下一次 5 历月日历提醒：</strong>将本次成功扣费日期填入在线保号提醒工具，导出 <code>.ics</code> 日历文件写入手机系统日历。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="sec-head">
+        <h2 class="sec-title">4.1 Quick Dialing Format &amp; Network Shortcode Card · 国际拨号与网络指令速查</h2>
+        <span class="sec-sub">+44 E.164 &amp; Carrier Codes</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="card-white">
+          <h3>UK +44 Number Formatting Rules</h3>
+          <ul>
+            <li><strong>UK Domestic:</strong> <code>07700 900123</code> (11 digits with leading trunk <code>0</code>)</li>
+            <li><strong>E.164 Strict (Forms/SMS):</strong> <code>+447700900123</code> (Drop trunk <code>0</code>!)</li>
+            <li><strong>International Spaced:</strong> <code>+44 7700 900123</code></li>
+            <li><strong>IDD Landline Prefix:</strong> <code>0044 7700 900123</code></li>
+            <li><em>Never dial <code>+44 07...</code> — always remove the domestic leading zero after <code>+44</code>.</em></li>
+          </ul>
+        </div>
+        <div class="card-white">
+          <h3>Essential giffgaff APN &amp; Shortcodes</h3>
+          <ul>
+            <li><strong>Official APN:</strong> <code>giffgaff.com</code> (User: <code>gg</code>, Pass: <code>p</code>)</li>
+            <li><strong>Check PAYG Balance (USSD):</strong> <code>*100#</code></li>
+            <li><strong>Top-Up Voucher Shortcode:</strong> <code>43430</code></li>
+            <li><strong>Voicemail Access / Off / On:</strong> <code>443</code> / <code>1626</code> / <code>1616</code></li>
+            <li><strong>SIM ICCID Prefix:</strong> <code>894411...</code> (19 digits, Luhn mod-10 checked)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="sec-head">
+        <h2 class="sec-title">4.2 Clickable Reference Directory · 在线工具与延伸阅读文档目录</h2>
+        <span class="sec-sub">Direct Clickable URLs</span>
+      </div>
+
+      <ul class="ref-list">
+        <li class="ref-item">
+          <div>
+            <span class="ref-title">1. Verified giffgaff China Mainland Roaming Rates &amp; Rules (English Reference)</span>
+            <span class="ref-sub">Complete PAYG tariff breakdown, partner network tips, and roaming troubleshooting.</span>
+          </div>
+          <a class="ref-url" href="https://getgiffgaff.com/en/guides/giffgaff-china-roaming-rates/">https://getgiffgaff.com/en/guides/giffgaff-china-roaming-rates/</a>
+        </li>
+        <li class="ref-item">
+          <div>
+            <span class="ref-title">2. UK SIM 6-Calendar-Month Keep-Alive Reminder &amp; <code>.ics</code> Generator (Web Tool)</span>
+            <span class="ref-sub">Interactive month-end clamping calculator with 1-click RFC 5545 <code>.ics</code> calendar export.</span>
+          </div>
+          <a class="ref-url" href="https://getgiffgaff.com/en/tools/keep-number-reminder/">https://getgiffgaff.com/en/tools/keep-number-reminder/</a>
+        </li>
+        <li class="ref-item">
+          <div>
+            <span class="ref-title">3. giffgaff 日常使用、国内漫游设置与低成本保号实操指南（中文完整版）</span>
+            <span class="ref-sub">涵盖激活后首月设置、收发短信格式、漫游防扣费开关及长期保号经验。</span>
+          </div>
+          <a class="ref-url" href="https://getgiffgaff.com/guides/3-usage/">https://getgiffgaff.com/guides/3-usage/</a>
+        </li>
+        <li class="ref-item">
+          <div>
+            <span class="ref-title">4. giffgaff 充值与激活 3DS 支付失败排障指南（中文专项排障手册）</span>
+            <span class="ref-sub">针对银行卡拒付、3DS 验证白屏、风控锁单及充值卡兜底方案的逐步排查。</span>
+          </div>
+          <a class="ref-url" href="https://getgiffgaff.com/guides/giffgaff-payment-3ds-failed-fix/">https://getgiffgaff.com/guides/giffgaff-payment-3ds-failed-fix/</a>
+        </li>
+      </ul>
+
+      <div class="disclaimer-box">
+        <strong>Colophon, License &amp; Non-Affiliation Notice · 版权许可与免责声明：</strong><br/>
+        Published December 2026 (Tariff Verification Date: <strong>2026-12-28</strong>) · Licensed under <strong>Creative Commons Attribution 4.0 International (CC BY 4.0)</strong> — free to share, archive, and adapt with attribution to <a href="https://getgiffgaff.com/en/guides/giffgaff-china-roaming-rates/">getgiffgaff.com</a>. Independent third-party community handbook — <strong>not affiliated with, endorsed by, or sponsored by giffgaff Ltd. or Telefónica UK (O2)</strong>. "giffgaff" is a registered trademark of giffgaff Ltd., referenced strictly for factual compatibility and tariff documentation.
+      </div>
+    </div>
+
+    <footer class="running-footer">
+      <span>CC BY 4.0 Open Reference · Verified 2026-12-28 · Independent Third-Party Publication</span>
+      <span><a href="https://getgiffgaff.com/guides/3-usage/">getgiffgaff.com/guides/3-usage/</a> · Page 5 of 5</span>
+    </footer>
+  </section>
+
+</body>
+</html>
