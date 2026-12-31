@@ -14,6 +14,10 @@
   `https://getgiffgaff.com/en/guides/giffgaff-china-roaming-rates/`
 - **Upload Artifact**:
   `dist/uk-sim-keep-alive-chrome-ext-v1.0.0.zip`
+- **Store Promotional Screenshots (`1280×800` 24-bit RGB PNG, no alpha)**:
+  1. `chrome-extension/store-assets/cws-screenshot-1-keep-alive.png` (Tab 1: 6-Calendar-Month Keep-Alive & `.ics` Export)
+  2. `chrome-extension/store-assets/cws-screenshot-2-uk-formatter.png` (Tab 2: UK `+44` Formatter & `giffgaff.com` APN)
+  3. `chrome-extension/store-assets/cws-screenshot-3-china-roaming.png` (Tab 3: China Mainland PAYG Roaming Estimator)
 
 ---
 

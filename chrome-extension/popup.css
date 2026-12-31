@@ -393,6 +393,17 @@ body {
   margin-bottom: 8px;
 }
 
+.roaming-grid .field-group {
+  margin-bottom: 0;
+  justify-content: space-between;
+}
+
+.roaming-grid .field-label {
+  font-size: 11px;
+  white-space: nowrap;
+  gap: 4px;
+}
+
 .credit-row {
   padding-top: 7px;
   border-top: 1px solid rgba(0, 0, 0, 0.06);
