@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UK SIM Keep-Alive &amp; +44 Formatter</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand-row">
+      <div class="brand-title-group">
+        <span class="brand-badge">+44</span>
+        <div>
+          <h1 class="app-title">UK SIM Utility</h1>
+          <p class="app-subtitle">Keep-Alive · +44 Format · China PAYG</p>
+        </div>
+      </div>
+      <span class="privacy-pill" title="Zero permissions, zero network tracking, zero saved phone numbers">100% Local</span>
+    </div>
+
+    <nav class="segmented-tabs" role="tablist" aria-label="Utility sections">
+      <button type="button" class="tab-btn active" role="tab" aria-selected="true" aria-controls="panel-keepalive" id="tab-keepalive" data-tab="keepalive">
+        Keep-Alive (.ics)
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-formatter" id="tab-formatter" data-tab="formatter">
+        +44 &amp; APN
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-roaming" id="tab-roaming" data-tab="roaming">
+        China Roaming
+      </button>
+    </nav>
+  </header>
+
+  <main class="app-main">
+    <!-- TAB 1: KEEP-ALIVE (.ICS) -->
+    <section id="panel-keepalive" class="tab-panel active" role="tabpanel" aria-labelledby="tab-keepalive">
+      <div class="card">
+        <div class="field-group">
+          <label for="last-active-date" class="field-label">Last SIM Activity Date</label>
+          <input type="date" id="last-active-date" class="text-input" autocomplete="off" />
+        </div>
+
+        <div class="field-group">
+          <label for="action-type" class="field-label">What was that activity?</label>
+          <select id="action-type" class="select-input">
+            <option value="outgoing_sms">Sent 1 chargeable SMS (e.g. £0.30 roaming)</option>
+            <option value="call_or_data">Made chargeable call or PAYG data connection</option>
+            <option value="topup_or_plan">Purchased PAYG credit top-up or plan</option>
+            <option value="incoming_sms_only">Received free SMS / OTP codes ONLY (⚠️ No reset)</option>
+            <option value="wifi_app_login">Logged into app/web on Wi-Fi only (⚠️ No reset)</option>
+          </select>
+        </div>
+
+        <div class="field-group compact">
+          <label for="sim-label" class="field-label">Calendar Label <span class="label-hint">(optional, avoid full phone #)</span></label>
+          <input type="text" id="sim-label" class="text-input" placeholder="Primary UK +44 SIM" maxlength="40" autocomplete="off" />
+        </div>
+      </div>
+
+      <div id="keepalive-alert" class="callout callout-warning hidden" role="alert"></div>
+
+      <div id="keepalive-results" class="card metrics-card">
+        <div class="metric-grid">
+          <div class="metric-box highlight-blue">
+            <span class="metric-eyebrow">5-Month Reminder</span>
+            <strong id="out-5m-date" class="metric-date">—</strong>
+            <span id="out-5m-rel" class="metric-sub">Recommended action day</span>
+          </div>
+          <div class="metric-box highlight-slate">
+            <span class="metric-eyebrow">6-Month Hard Cutoff</span>
+            <strong id="out-6m-date" class="metric-date">—</strong>
+            <span id="out-6m-rel" class="metric-sub">Official T&amp;Cs deadline</span>
+          </div>
+        </div>
+        <div class="myth-note" id="out-myth-note">
+          6 calendar months ≠ 180 days (month-end clamping applied).
+        </div>
+        <button type="button" id="btn-export-ics" class="primary-btn">
+          Download .ics Calendar Reminder (RFC 5545)
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 2: +44 FORMATTER & APN -->
+    <section id="panel-formatter" class="tab-panel" role="tabpanel" aria-labelledby="tab-formatter" hidden>
+      <div class="card">
+        <div class="field-group compact">
+          <label for="uk-number-input" class="field-label">UK Mobile Number <span class="label-hint">(never saved)</span></label>
+          <input type="text" id="uk-number-input" class="text-input mono" placeholder="07123 456789 or +44 7123 456789" autocomplete="off" spellcheck="false" />
+        </div>
+        <p id="formatter-feedback" class="helper-text">Paste 07xxx, +44 7xxx, +44 (0)7xxx, or 0044 7xxx to normalize.</p>
+
+        <div id="formatter-outputs" class="copy-list">
+          <div class="copy-row">
+            <div>
+              <span class="copy-tag">E.164 (Forms / Banks)</span>
+              <code id="fmt-e164" class="copy-val">+447700900123</code>
+            </div>
+            <button type="button" class="copy-btn" data-copy-target="fmt-e164">Copy</button>
+          </div>
+          <div class="copy-row">
+            <div>
+              <span class="copy-tag">International Spaced</span>
+              <code id="fmt-intl" class="copy-val">+44 7700 900123</code>
+            </div>
+            <button type="button" class="copy-btn" data-copy-target="fmt-intl">Copy</button>
+          </div>
+          <div class="copy-row">
+            <div>
+              <span class="copy-tag">IDD Prefix (0044)</span>
+              <code id="fmt-idd" class="copy-val">0044 7700 900123</code>
+            </div>
+            <button type="button" class="copy-btn" data-copy-target="fmt-idd">Copy</button>
+          </div>
+          <div class="copy-row">
+            <div>
+              <span class="copy-tag">UK Domestic (07)</span>
+              <code id="fmt-uk" class="copy-val">07700 900123</code>
+            </div>
+            <button type="button" class="copy-btn" data-copy-target="fmt-uk">Copy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="section-heading">giffgaff APN &amp; Balance Shortcodes</h2>
+        <div class="copy-list compact-list">
+          <div class="copy-row">
+            <div>
+              <span class="copy-tag">Official Data APN (Username: gg)</span>
+              <code id="apn-val" class="copy-val">giffgaff.com</code>
+            </div>
+            <button type="button" class="copy-btn" data-copy-target="apn-val">Copy</button>
+          </div>
+          <div class="copy-row">
+            <div>
+              <span class="copy-tag">Check PAYG Balance (Free USSD)</span>
+              <code id="ussd-bal" class="copy-val">*100#</code>
+            </div>
+            <button type="button" class="copy-btn" data-copy-target="ussd-bal">Copy</button>
+          </div>
+          <div class="copy-row">
+            <div>
+              <span class="copy-tag">Top-Up Voucher Line</span>
+              <code id="ussd-topup" class="copy-val">43430</code>
+            </div>
+            <button type="button" class="copy-btn" data-copy-target="ussd-topup">Copy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: CHINA ROAMING ESTIMATOR -->
+    <section id="panel-roaming" class="tab-panel" role="tabpanel" aria-labelledby="tab-roaming" hidden>
+      <div class="callout callout-info">
+        <strong>PAYG Credit Only:</strong> UK monthly plans (goodybags) do <strong>not</strong> cover China Mainland. Keep cellular data roaming OFF; incoming OTP SMS is free.
+      </div>
+
+      <div class="card">
+        <div class="roaming-grid">
+          <div class="field-group compact">
+            <label for="roam-in-sms" class="field-label">Incoming SMS <span class="rate-pill free">Free</span></label>
+            <input type="number" id="roam-in-sms" class="text-input" min="0" max="9999" step="1" value="20" />
+          </div>
+          <div class="field-group compact">
+            <label for="roam-out-sms" class="field-label">Outgoing SMS <span class="rate-pill">£0.30/txt</span></label>
+            <input type="number" id="roam-out-sms" class="text-input" min="0" max="9999" step="1" value="1" />
+          </div>
+          <div class="field-group compact">
+            <label for="roam-calls" class="field-label">Calls (Make/Recv) <span class="rate-pill">£1.00/min</span></label>
+            <input type="number" id="roam-calls" class="text-input" min="0" max="9999" step="1" value="0" />
+          </div>
+          <div class="field-group compact">
+            <label for="roam-data" class="field-label">Mobile Data (MB) <span class="rate-pill warn">£0.20/MB</span></label>
+            <input type="number" id="roam-data" class="text-input" min="0" max="99999" step="0.5" value="0" />
+          </div>
+        </div>
+
+        <div class="field-group compact credit-row">
+          <label for="roam-credit" class="field-label">Current PAYG Credit (£) <span class="label-hint">(optional)</span></label>
+          <input type="number" id="roam-credit" class="text-input" min="0" max="500" step="0.5" value="10" />
+        </div>
+      </div>
+
+      <div class="card summary-card">
+        <div class="summary-total-row">
+          <div>
+            <span class="metric-eyebrow">Estimated China PAYG Cost</span>
+            <strong id="roam-total" class="total-amount">£0.30</strong>
+          </div>
+          <div class="credit-summary" id="roam-credit-box">
+            <span class="metric-eyebrow">Remaining Credit</span>
+            <strong id="roam-remaining" class="remaining-amount">£9.70</strong>
+          </div>
+        </div>
+
+        <ul class="breakdown-list">
+          <li><span>Incoming SMS (<span id="brk-in-count">20</span> × £0.00)</span><strong id="brk-in-cost">£0.00</strong></li>
+          <li><span>Outgoing SMS (<span id="brk-out-count">1</span> × £0.30)</span><strong id="brk-out-cost">£0.30</strong></li>
+          <li><span>Voice Calls (<span id="brk-call-min">0</span> min × £1.00)</span><strong id="brk-call-cost">£0.00</strong></li>
+          <li><span>Roaming Data (<span id="brk-data-mb">0</span> MB × £0.20)</span><strong id="brk-data-cost">£0.00</strong></li>
+        </ul>
+
+        <p id="roam-cycles-note" class="helper-text">
+          £10.00 PAYG credit covers up to 33 keep-alive SMS cycles (1 SMS every 5–6 months).
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <div class="footer-links">
+      <a href="https://getgiffgaff.com/en/tools/keep-number-reminder/" target="_blank" rel="noopener noreferrer">Keep-Alive Web Tool</a>
+      <span class="dot">·</span>
+      <a href="https://getgiffgaff.com/en/guides/giffgaff-china-roaming-rates/" target="_blank" rel="noopener noreferrer">China Roaming Rates</a>
+    </div>
+    <p class="disclaimer">Independent third-party utility — not affiliated with giffgaff Ltd.</p>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

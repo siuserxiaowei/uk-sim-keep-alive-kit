@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "UK SIM Keep-Alive & +44 Formatter (giffgaff Utility)",
+  "short_name": "UK SIM Utility",
+  "version": "1.0.0",
+  "description": "Calculate UK SIM 6-month inactivity deadlines (.ics), format +44 numbers & giffgaff APN, and estimate China PAYG roaming costs.",
+  "homepage_url": "https://getgiffgaff.com/en/tools/keep-number-reminder/",
+  "permissions": [],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "UK SIM Keep-Alive & +44 Formatter",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}
