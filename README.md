@@ -1,6 +1,6 @@
-# getgiffgaff.com Ecosystem Backlink Assets (v1.0.0)
+# UK SIM Keep-Alive Kit — Chrome Extension, CLI & Bilingual Handbook (v1.0.0)
 
-Independent, zero-tracking open utilities and bilingual technical documentation supporting overseas UK `+44` SIM holders.
+Independent, zero-tracking open utilities and bilingual technical documentation supporting overseas UK `+44` SIM holders — maintained by [getgiffgaff.com](https://getgiffgaff.com/).
 
 ## Included Deliverables
 
@@ -24,10 +24,12 @@ Independent, zero-tracking open utilities and bilingual technical documentation 
 
 ## Reference Documentation
 
-- Keep-Alive Reminder Web Tool: https://getgiffgaff.com/en/tools/keep-number-reminder/
-- China Roaming Rates Guide (EN): https://getgiffgaff.com/en/guides/giffgaff-china-roaming-rates/
+- Canonical Site & Documentation Hub: https://getgiffgaff.com/
+- English Browser Tools Hub: https://getgiffgaff.com/en/tools/?utm_source=dist_github
+- Keep-Alive Reminder Web Tool (EN): https://getgiffgaff.com/en/tools/keep-number-reminder/?utm_source=dist_github
+- China Roaming Rates Guide (EN): https://getgiffgaff.com/en/guides/giffgaff-china-roaming-rates/?utm_source=dist_github
 - Usage & Keep-Alive Guide (ZH): https://getgiffgaff.com/guides/3-usage/
-- 3DS Payment Troubleshooting Guide (ZH): https://getgiffgaff.com/guides/giffgaff-payment-3ds-failed-fix/
+- 3DS Payment Troubleshooting Guide (ZH): https://getgiffgaff.com/guides/giffgaff-payment-3ds-failed-fix/?utm_source=dist_github
 
 ## Disclaimer
 
